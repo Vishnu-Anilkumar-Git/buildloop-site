@@ -1,0 +1,24 @@
+node_modules
+dist
+.wrangler
+.freebuff
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+
+# Django
+backend/.venv/
+backend/db.sqlite3
+backend/media/
+backend/**/__pycache__/
+backend/pip-install.log
+
+# Admin SPA
+admin/node_modules/
+admin/dist/
+admin/install.log

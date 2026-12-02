@@ -1,0 +1,203 @@
+{
+  "width": 375,
+  "scrollWidth": 375,
+  "height": 10514,
+  "sections": [
+    "top",
+    "features",
+    "work",
+    "process",
+    "security",
+    "pricing",
+    "faq",
+    "cta"
+  ],
+  "metrics": [],
+  "h1": "Software, built properly, end to end",
+  "h2s": [
+    "A small team, end to end",
+    "What we've been building",
+    "A short loop, run properly",
+    "Security is part of the build",
+    "Every engagement is scoped first",
+    "Before we start",
+    "Tell us what you're building"
+  ],
+  "smallTargets": [
+    {
+      "text": "Skip to content",
+      "h": 1
+    }
+  ],
+  "overflow": [],
+  "faqOpen": true,
+  "footerColumns": "155.5px 155.5px"
+}
+{
+  "width": 768,
+  "scrollWidth": 768,
+  "height": 8718,
+  "sections": [
+    "top",
+    "features",
+    "work",
+    "process",
+    "security",
+    "pricing",
+    "faq",
+    "cta"
+  ],
+  "metrics": [],
+  "h1": "Software, built properly, end to end",
+  "h2s": [
+    "A small team, end to end",
+    "What we've been building",
+    "A short loop, run properly",
+    "Security is part of the build",
+    "Every engagement is scoped first",
+    "Before we start",
+    "Tell us what you're building"
+  ],
+  "smallTargets": [
+    {
+      "text": "Skip to content",
+      "h": 1
+    }
+  ],
+  "overflow": [
+    {
+      "tag": "DIV",
+      "cls": "absolute inset-x-0 -top-10 bottom-0 -z-10 rounded-[40px] bg-",
+      "right": 788
+    }
+  ],
+  "faqOpen": true,
+  "footerColumns": "250.344px 178.828px 178.812px"
+}
+{
+  "width": 1280,
+  "scrollWidth": 1280,
+  "height": 8042,
+  "sections": [
+    "top",
+    "features",
+    "work",
+    "process",
+    "security",
+    "pricing",
+    "faq",
+    "cta"
+  ],
+  "metrics": [],
+  "h1": "Software, built properly, end to end",
+  "h2s": [
+    "A small team, end to end",
+    "What we've been building",
+    "A short loop, run properly",
+    "Security is part of the build",
+    "Every engagement is scoped first",
+    "Before we start",
+    "Tell us what you're building"
+  ],
+  "smallTargets": [
+    {
+      "text": "Skip to content",
+      "h": 1
+    },
+    {
+      "text": "Services",
+      "h": 33
+    },
+    {
+      "text": "Work",
+      "h": 33
+    },
+    {
+      "text": "Process",
+      "h": 33
+    },
+    {
+      "text": "Security",
+      "h": 33
+    },
+    {
+      "text": "Pricing",
+      "h": 33
+    },
+    {
+      "text": "FAQ",
+      "h": 33
+    },
+    {
+      "text": "Start a project",
+      "h": 33
+    }
+  ],
+  "overflow": [],
+  "faqOpen": true,
+  "footerColumns": "395.281px 282.359px 282.344px"
+}
+{
+  "width": 1536,
+  "scrollWidth": 1536,
+  "height": 8042,
+  "sections": [
+    "top",
+    "features",
+    "work",
+    "process",
+    "security",
+    "pricing",
+    "faq",
+    "cta"
+  ],
+  "metrics": [],
+  "h1": "Software, built properly, end to end",
+  "h2s": [
+    "A small team, end to end",
+    "What we've been building",
+    "A short loop, run properly",
+    "Security is part of the build",
+    "Every engagement is scoped first",
+    "Before we start",
+    "Tell us what you're building"
+  ],
+  "smallTargets": [
+    {
+      "text": "Skip to content",
+      "h": 1
+    },
+    {
+      "text": "Services",
+      "h": 33
+    },
+    {
+      "text": "Work",
+      "h": 33
+    },
+    {
+      "text": "Process",
+      "h": 33
+    },
+    {
+      "text": "Security",
+      "h": 33
+    },
+    {
+      "text": "Pricing",
+      "h": 33
+    },
+    {
+      "text": "FAQ",
+      "h": 33
+    },
+    {
+      "text": "Start a project",
+      "h": 33
+    }
+  ],
+  "overflow": [],
+  "faqOpen": true,
+  "footerColumns": "395.281px 282.359px 282.344px"
+}
+saved audit/after-*.png

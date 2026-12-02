@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#0b0908" />
+    <!--
+      Title, description, Open Graph tags, favicon and the webfont are written
+      at runtime from /api/v1/site/ so the head is content-managed too. The
+      empty title here is intentional: no copy is hardcoded.
+    -->
+    <title></title>
+    <!-- The brand font is chosen at runtime; preconnect so the stylesheet
+         request starts without an extra DNS/TLS round trip. display=swap is
+         part of the generated Google Fonts URL in src/lib/theme.ts. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
