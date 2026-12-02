@@ -148,18 +148,15 @@ export class SiteError extends Error {}
 export const STATIC_SITE = import.meta.env.VITE_STATIC_SITE === '1'
 
 export async function loadSite(previewToken?: string | null): Promise<SiteData> {
-  const query = previewToken ? `?preview=${encodeURIComponent(previewToken)}` : ''
-  try {
-    return await fetchSite(query)
-  } catch (error) {
-    // Preview links always need the live API: a snapshot cannot show hidden
-    // sections or bypass the token check.
-    if (STATIC_SITE && !previewToken) {
-      const snapshot = await fetchSnapshot()
-      if (snapshot) return snapshot
-    }
-    throw error
+  // A static build reads its snapshot first: there is no API to call, and
+  // asking for one only logs a failed request in the console. Preview links
+  // always need the live API, since a snapshot cannot show hidden sections.
+  if (STATIC_SITE && !previewToken) {
+    const snapshot = await fetchSnapshot()
+    if (snapshot) return snapshot
   }
+  const query = previewToken ? `?preview=${encodeURIComponent(previewToken)}` : ''
+  return fetchSite(query)
 }
 
 async function fetchSite(query: string): Promise<SiteData> {
