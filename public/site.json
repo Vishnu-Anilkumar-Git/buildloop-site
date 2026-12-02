@@ -1,0 +1,800 @@
+{
+  "version": "2026-12-02T10:11:04.301749+00:00",
+  "preview": false,
+  "site": {
+    "company_name": "BuildLoop",
+    "tagline": "An independent software company building web products from first sketch to production.",
+    "logo": {
+      "url": "",
+      "alt": ""
+    },
+    "favicon": {
+      "url": "",
+      "alt": ""
+    },
+    "contact": {
+      "email": "",
+      "phone": "",
+      "location": ""
+    },
+    "whatsapp": {
+      "enabled": false,
+      "number": "",
+      "message": "Hi BuildLoop, I would like to talk about a project."
+    },
+    "announcement": {
+      "enabled": false,
+      "text": "",
+      "url": "",
+      "starts_at": null,
+      "ends_at": null
+    },
+    "brand": {
+      "primary": "#ff7a45",
+      "accent": "#ffb547",
+      "font": "google-sans",
+      "font_family": "",
+      "font_stack": "'Google Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif"
+    },
+    "header": {
+      "cta": {
+        "label": "Start a project",
+        "url": "#cta"
+      },
+      "secondary": {
+        "label": "How we work",
+        "url": "#process"
+      }
+    },
+    "footer": {
+      "legal": "© BuildLoop. All rights reserved.",
+      "social": []
+    },
+    "chat": {
+      "enabled": false,
+      "title": "Ask us anything",
+      "greeting": "Thanks for stopping by. Leave a question and we will reply by email.",
+      "questions": [
+        "What do you build?",
+        "How do you price work?",
+        "Who owns the code?"
+      ]
+    },
+    "form": {
+      "submit_label": "Send a note",
+      "success_message": "Thanks. We will reply to the address you gave us.",
+      "error_message": "Something went wrong. Please try again."
+    },
+    "seo": {
+      "title": "BuildLoop — software design and engineering",
+      "description": "BuildLoop is an independent software company. We design, build and ship web products with the teams who use them.",
+      "og_image": {
+        "url": "",
+        "alt": ""
+      }
+    }
+  },
+  "sections": [
+    {
+      "key": "header",
+      "label": "Header & navigation",
+      "enabled": true,
+      "disabled": false,
+      "chrome": true,
+      "order": 0,
+      "layout": "floating-pill",
+      "background": "dark",
+      "eyebrow": "",
+      "heading": "",
+      "heading_highlight": "",
+      "subheading": "",
+      "cta": {
+        "label": "Start a project",
+        "url": "#cta"
+      },
+      "image": {
+        "url": "",
+        "alt": ""
+      },
+      "microcopy": {},
+      "items": [
+        {
+          "id": 10,
+          "label": "Services",
+          "url": "#services"
+        },
+        {
+          "id": 11,
+          "label": "Work",
+          "url": "#work"
+        },
+        {
+          "id": 12,
+          "label": "Process",
+          "url": "#process"
+        },
+        {
+          "id": 13,
+          "label": "Security",
+          "url": "#security"
+        },
+        {
+          "id": 14,
+          "label": "Pricing",
+          "url": "#pricing"
+        }
+      ],
+      "empty": false
+    },
+    {
+      "key": "hero",
+      "label": "Hero",
+      "enabled": true,
+      "disabled": false,
+      "chrome": false,
+      "order": 1,
+      "layout": "centered",
+      "background": "dark",
+      "eyebrow": "",
+      "heading": "Software, built",
+      "heading_highlight": "",
+      "subheading": "BuildLoop is an independent software company. We design, build and ship web products with the people who use them.",
+      "cta": {
+        "label": "Start a project",
+        "url": "#cta"
+      },
+      "image": {
+        "url": "",
+        "alt": ""
+      },
+      "microcopy": {
+        "heading_line_two": "properly.",
+        "secondary_label": "See how we work",
+        "secondary_url": "#process",
+        "footnote": "No sales sequence. Tell us what you're building and we'll reply.",
+        "highlight": "properly",
+        "image_alt": ""
+      },
+      "items": [
+        {
+          "id": 3,
+          "label": "Open for new projects",
+          "url": "#cta"
+        }
+      ],
+      "empty": false
+    },
+    {
+      "key": "services",
+      "label": "Services",
+      "enabled": true,
+      "disabled": false,
+      "chrome": false,
+      "order": 2,
+      "layout": "bento",
+      "background": "dark",
+      "eyebrow": "What we do",
+      "heading": "A small team, end to end",
+      "heading_highlight": "",
+      "subheading": "Strategy, design and engineering in one loop, from the first sketch to a release people can use.",
+      "cta": null,
+      "image": {
+        "url": "",
+        "alt": ""
+      },
+      "microcopy": {},
+      "items": [
+        {
+          "id": 9,
+          "title": "Product engineering",
+          "description": "Web applications designed, built and maintained by the same small team.",
+          "visual": "collab",
+          "span": 2,
+          "image": {
+            "url": "",
+            "alt": ""
+          },
+          "highlights": [
+            {
+              "id": 35,
+              "kind": "note",
+              "label": "Ship in small, reviewable steps.",
+              "value": "",
+              "colour": ""
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "title": "Platform and delivery",
+          "description": "Environments, pipelines and monitoring that make releases uneventful.",
+          "visual": "automation",
+          "span": 1,
+          "image": {
+            "url": "",
+            "alt": ""
+          },
+          "highlights": [
+            {
+              "id": 36,
+              "kind": "flow",
+              "label": "Commit",
+              "value": "",
+              "colour": "#ff7a45"
+            },
+            {
+              "id": 37,
+              "kind": "flow",
+              "label": "Test and review",
+              "value": "",
+              "colour": "#ff4d6d"
+            },
+            {
+              "id": 38,
+              "kind": "flow",
+              "label": "Deploy",
+              "value": "",
+              "colour": "#ffb547"
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "title": "Product analytics",
+          "description": "Instrument the product so decisions rest on evidence, not opinion.",
+          "visual": "analytics",
+          "span": 1,
+          "image": {
+            "url": "",
+            "alt": ""
+          },
+          "highlights": [
+            {
+              "id": 39,
+              "kind": "stat",
+              "label": "We track",
+              "value": "outcomes",
+              "colour": ""
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "title": "Works with your stack",
+          "description": "We work alongside the tools your team already uses, rather than replacing them.",
+          "visual": "integrations",
+          "span": 2,
+          "image": {
+            "url": "",
+            "alt": ""
+          },
+          "highlights": [
+            {
+              "id": 40,
+              "kind": "app",
+              "label": "GitHub",
+              "value": "G",
+              "colour": ""
+            },
+            {
+              "id": 41,
+              "kind": "app",
+              "label": "Slack",
+              "value": "S",
+              "colour": ""
+            },
+            {
+              "id": 42,
+              "kind": "app",
+              "label": "Figma",
+              "value": "F",
+              "colour": ""
+            },
+            {
+              "id": 43,
+              "kind": "app",
+              "label": "Linear",
+              "value": "L",
+              "colour": ""
+            },
+            {
+              "id": 44,
+              "kind": "app",
+              "label": "Notion",
+              "value": "N",
+              "colour": ""
+            },
+            {
+              "id": 45,
+              "kind": "app",
+              "label": "Vercel",
+              "value": "V",
+              "colour": ""
+            },
+            {
+              "id": 46,
+              "kind": "app",
+              "label": "Sentry",
+              "value": "S",
+              "colour": ""
+            },
+            {
+              "id": 47,
+              "kind": "app",
+              "label": "Stripe",
+              "value": "S",
+              "colour": ""
+            },
+            {
+              "id": 48,
+              "kind": "app",
+              "label": "Jira",
+              "value": "J",
+              "colour": ""
+            },
+            {
+              "id": 49,
+              "kind": "app",
+              "label": "Drive",
+              "value": "D",
+              "colour": ""
+            },
+            {
+              "id": 50,
+              "kind": "app",
+              "label": "Zoom",
+              "value": "Z",
+              "colour": ""
+            },
+            {
+              "id": 51,
+              "kind": "app",
+              "label": "Intercom",
+              "value": "I",
+              "colour": ""
+            }
+          ]
+        }
+      ],
+      "empty": false
+    },
+    {
+      "key": "work",
+      "label": "Work",
+      "enabled": true,
+      "disabled": false,
+      "chrome": false,
+      "order": 3,
+      "layout": "case-grid",
+      "background": "raised",
+      "eyebrow": "Selected work",
+      "heading": "What we've been building",
+      "heading_highlight": "",
+      "subheading": "The public portfolio is still being put together. The cards below are layout samples, not client engagements.",
+      "cta": null,
+      "image": {
+        "url": "",
+        "alt": ""
+      },
+      "microcopy": {
+        "badge_label": "Sample project",
+        "link_label": "Read the case study"
+      },
+      "items": [
+        {
+          "id": 4,
+          "title": "Inventory console",
+          "client": "",
+          "summary": "A sample internal tool: stock levels, reorder points and supplier notes on one screen, built for a warehouse team with no patience for spreadsheets.",
+          "case_study_url": "",
+          "cover": {
+            "url": "",
+            "alt": ""
+          },
+          "is_sample": true
+        },
+        {
+          "id": 5,
+          "title": "Booking flow",
+          "client": "",
+          "summary": "A sample booking product: availability, payment and confirmation in four steps, with an admin view for the people running the calendar.",
+          "case_study_url": "",
+          "cover": {
+            "url": "",
+            "alt": ""
+          },
+          "is_sample": true
+        },
+        {
+          "id": 6,
+          "title": "Reporting dashboard",
+          "client": "",
+          "summary": "A sample analytics view: weekly active use and cohort retention, readable by people who do not live in a BI tool.",
+          "case_study_url": "",
+          "cover": {
+            "url": "",
+            "alt": ""
+          },
+          "is_sample": true
+        }
+      ],
+      "empty": false
+    },
+    {
+      "key": "process",
+      "label": "Process",
+      "enabled": true,
+      "disabled": false,
+      "chrome": false,
+      "order": 4,
+      "layout": "numbered-row",
+      "background": "dark",
+      "eyebrow": "How we work",
+      "heading": "A short loop, run properly",
+      "heading_highlight": "",
+      "subheading": "",
+      "cta": null,
+      "image": {
+        "url": "",
+        "alt": ""
+      },
+      "microcopy": {},
+      "items": [
+        {
+          "id": 7,
+          "title": "Understand the problem",
+          "description": "We start with your users, your constraints and the outcome you need. No boilerplate proposal.",
+          "number": 1
+        },
+        {
+          "id": 8,
+          "title": "Build in the open",
+          "description": "Short cycles, working software and something you can click at the end of every week.",
+          "number": 2
+        },
+        {
+          "id": 9,
+          "title": "Ship and stay",
+          "description": "You get documented code and a proper handover, and we stay available while your team takes it on.",
+          "number": 3
+        }
+      ],
+      "empty": false
+    },
+    {
+      "key": "security",
+      "label": "Secure by default",
+      "enabled": true,
+      "disabled": false,
+      "chrome": false,
+      "order": 5,
+      "layout": "point-grid",
+      "background": "tint",
+      "eyebrow": "Secure by default",
+      "heading": "Security is part of the build",
+      "heading_highlight": "",
+      "subheading": "The practices we bring to every project. We do not claim certifications we have not earned.",
+      "cta": null,
+      "image": {
+        "url": "",
+        "alt": ""
+      },
+      "microcopy": {
+        "note": "Ask us for the current security notes for your project."
+      },
+      "items": [
+        {
+          "id": 7,
+          "title": "Least privilege",
+          "description": "Access is scoped to the task, reviewed, and removed when it is no longer needed."
+        },
+        {
+          "id": 8,
+          "title": "Encrypted in transit",
+          "description": "HTTPS everywhere, with HSTS and secure cookies in production."
+        },
+        {
+          "id": 9,
+          "title": "Dependencies kept current",
+          "description": "Automated update checks and a deliberately short list of third-party packages."
+        },
+        {
+          "id": 10,
+          "title": "Backups you can restore",
+          "description": "Scheduled backups, with a restore tested before launch rather than after an incident."
+        },
+        {
+          "id": 11,
+          "title": "Input treated as hostile",
+          "description": "Validation on the way in and escaping on the way out, on both sides of the API."
+        },
+        {
+          "id": 12,
+          "title": "Audit trails",
+          "description": "Content changes are logged with who changed what, and previous versions can be restored."
+        }
+      ],
+      "empty": false
+    },
+    {
+      "key": "pricing",
+      "label": "Pricing",
+      "enabled": true,
+      "disabled": false,
+      "chrome": false,
+      "order": 6,
+      "layout": "three-card-toggle",
+      "background": "dark",
+      "eyebrow": "Ways to work",
+      "heading": "Every engagement is scoped first",
+      "heading_highlight": "",
+      "subheading": "We agree the deliverables, the time and the price in writing before work starts.",
+      "cta": null,
+      "image": {
+        "url": "",
+        "alt": ""
+      },
+      "microcopy": {
+        "monthly_label": "Monthly",
+        "yearly_label": "Yearly",
+        "yearly_note": "Two months free",
+        "popular_label": "Popular",
+        "currency_symbol": "$",
+        "price_free_note": "forever",
+        "price_unit_note": "per person, per month",
+        "price_on_request_label": "Scoped with you",
+        "features_heading": "What is included"
+      },
+      "items": [
+        {
+          "id": 7,
+          "name": "Discovery sprint",
+          "description": "A short, fixed piece of work to de-risk the build.",
+          "price_monthly": "0.00",
+          "price_yearly": "0.00",
+          "price_on_request": true,
+          "billing_note": "",
+          "is_popular": false,
+          "cta_label": "Talk to us",
+          "cta_url": "#cta",
+          "features": [
+            {
+              "id": 25,
+              "label": "Problem and user interviews"
+            },
+            {
+              "id": 26,
+              "label": "Technical spike"
+            },
+            {
+              "id": 27,
+              "label": "Written scope and estimate"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Product build",
+          "description": "A small team that ships working software every week.",
+          "price_monthly": "0.00",
+          "price_yearly": "0.00",
+          "price_on_request": true,
+          "billing_note": "",
+          "is_popular": true,
+          "cta_label": "Talk to us",
+          "cta_url": "#cta",
+          "features": [
+            {
+              "id": 28,
+              "label": "Design and engineering"
+            },
+            {
+              "id": 29,
+              "label": "Weekly demo"
+            },
+            {
+              "id": 30,
+              "label": "Tests and documentation"
+            },
+            {
+              "id": 31,
+              "label": "Handover to your team"
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "name": "Ongoing support",
+          "description": "Keep the product healthy after launch.",
+          "price_monthly": "0.00",
+          "price_yearly": "0.00",
+          "price_on_request": true,
+          "billing_note": "",
+          "is_popular": false,
+          "cta_label": "Talk to us",
+          "cta_url": "#cta",
+          "features": [
+            {
+              "id": 32,
+              "label": "Monitoring and fixes"
+            },
+            {
+              "id": 33,
+              "label": "Small improvements"
+            },
+            {
+              "id": 34,
+              "label": "A direct channel to the team"
+            }
+          ]
+        }
+      ],
+      "empty": false
+    },
+    {
+      "key": "faq",
+      "label": "FAQ",
+      "enabled": true,
+      "disabled": false,
+      "chrome": false,
+      "order": 8,
+      "layout": "accordion",
+      "background": "dark",
+      "eyebrow": "Questions",
+      "heading": "Before we start",
+      "heading_highlight": "",
+      "subheading": "",
+      "cta": null,
+      "image": {
+        "url": "",
+        "alt": ""
+      },
+      "microcopy": {},
+      "items": [
+        {
+          "id": 13,
+          "question": "What kind of projects do you take on?",
+          "answer": "Web products where design and engineering both matter: new builds, rebuilds, and ongoing work on a product that already has users."
+        },
+        {
+          "id": 14,
+          "question": "How long does a project take?",
+          "answer": "It depends on scope. A discovery sprint is short. A first usable release is usually measured in weeks, and we agree the milestones in writing before we start."
+        },
+        {
+          "id": 15,
+          "question": "Do you work with our existing team?",
+          "answer": "Yes. We can lead the build, join your team, or pair with your engineers. The working agreement is the same either way."
+        },
+        {
+          "id": 16,
+          "question": "What do you need from us?",
+          "answer": "Someone who can make product decisions, access to the people who use the product, and a way to review work each week."
+        },
+        {
+          "id": 17,
+          "question": "How do you price work?",
+          "answer": "Each engagement is scoped in writing. We agree the deliverables, the time and the price before work starts."
+        },
+        {
+          "id": 18,
+          "question": "Who owns the code?",
+          "answer": "You do. The repository, infrastructure and documentation are yours from the first commit."
+        }
+      ],
+      "empty": false
+    },
+    {
+      "key": "cta",
+      "label": "Closing call to action",
+      "enabled": true,
+      "disabled": false,
+      "chrome": false,
+      "order": 9,
+      "layout": "centered-form",
+      "background": "brand",
+      "eyebrow": "",
+      "heading": "Tell us what you're building",
+      "heading_highlight": "",
+      "subheading": "A short note about the problem is enough. We'll reply with questions, not a sales deck.",
+      "cta": {
+        "label": "Send a note",
+        "url": ""
+      },
+      "image": {
+        "url": "",
+        "alt": ""
+      },
+      "microcopy": {
+        "placeholder": "you@company.com",
+        "input_label": "Email",
+        "success_message": "Thanks. We will be in touch shortly.",
+        "disclaimer": "We only use your details to reply. No newsletter.",
+        "error_message": "Something went wrong. Please try again.",
+        "sending_label": "Sending"
+      },
+      "items": [
+        {
+          "id": 3,
+          "key": "email",
+          "label": "Email",
+          "placeholder": "you@company.com",
+          "input_type": "email",
+          "required": true,
+          "maps_to": "email"
+        }
+      ],
+      "empty": false
+    },
+    {
+      "key": "footer",
+      "label": "Footer",
+      "enabled": true,
+      "disabled": false,
+      "chrome": true,
+      "order": 10,
+      "layout": "four-column",
+      "background": "dark",
+      "eyebrow": "",
+      "heading": "",
+      "heading_highlight": "",
+      "subheading": "An independent software company. Design and engineering, from first sketch to production.",
+      "cta": null,
+      "image": {
+        "url": "",
+        "alt": ""
+      },
+      "microcopy": {},
+      "items": [
+        {
+          "id": 7,
+          "title": "Site",
+          "links": [
+            {
+              "id": 27,
+              "label": "Services",
+              "url": "#services"
+            },
+            {
+              "id": 28,
+              "label": "Work",
+              "url": "#work"
+            },
+            {
+              "id": 29,
+              "label": "Process",
+              "url": "#process"
+            },
+            {
+              "id": 30,
+              "label": "Security",
+              "url": "#security"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "title": "More",
+          "links": [
+            {
+              "id": 31,
+              "label": "Pricing",
+              "url": "#pricing"
+            },
+            {
+              "id": 32,
+              "label": "FAQ",
+              "url": "#faq"
+            },
+            {
+              "id": 33,
+              "label": "Start a project",
+              "url": "#cta"
+            }
+          ]
+        }
+      ],
+      "empty": false
+    }
+  ]
+}

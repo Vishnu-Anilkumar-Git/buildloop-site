@@ -131,11 +131,38 @@ used for the UI pass. `audit/shoot.mjs` re-captures them at 375, 768, 1280 and
 
 ## Deploying
 
-`deploy.json` still deploys the Vite build (assets + Worker) with Freebuff
-Sites. The Django service cannot run on Sites: host it anywhere Python runs,
-then set the Worker's `API_ORIGIN` to that origin. If `API_ORIGIN` is unset or
-unreachable the API answers 503/502 and the page shows its error state rather
-than an empty shell.
+`deploy.json` deploys the Vite build (assets + Worker) with Freebuff Sites. The
+Django service cannot run on Sites: host it anywhere Python runs, then set the
+Worker's `API_ORIGIN` to that origin. If `API_ORIGIN` is unset or unreachable
+the API answers 503/502 and the page shows its error state rather than an empty
+shell.
+
+### GitHub Pages
+
+`.github/workflows/pages.yml` publishes the static build to
+`https://<owner>.github.io/buildloop-site/` on every push to `main` (and on
+manual dispatch). Pages only serves files, so the site runs from a **content
+snapshot** instead of the API:
+
+1. `cd backend && .venv/Scripts/python.exe manage.py export_site` writes the
+   live payload to `public/site.json`. Commit it after content changes; the
+   command warns if the payload points at uploaded `/media/` files, which a
+   static host cannot serve.
+2. The workflow sets `VITE_STATIC_SITE=1`, so `src/lib/site.ts` falls back to
+   `site.json` when `/api/v1/site/` is missing. Preview links still need the API.
+3. `PAGES_BASE_NAME=<repo>` builds with the `/buildloop-site/` base and skips
+   the Worker, which Pages could not run anyway.
+
+Build the same artifact locally:
+
+```sh
+PAGES_BASE_NAME=buildloop-site VITE_STATIC_SITE=1 npm run build
+```
+
+What a Pages copy cannot do: the closing form posts to `/api/v1/leads/` and the
+chat to `/api/v1/chat/`, and the admin SPA needs the Django service. For a
+fully live site, deploy the backend where Python runs (plus a Worker with
+`API_ORIGIN` set) and use that origin instead.
 
 ## Honest content
 

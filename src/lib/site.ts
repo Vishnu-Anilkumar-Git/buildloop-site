@@ -142,8 +142,27 @@ export type SiteData = {
 
 export class SiteError extends Error {}
 
+// A static build (GitHub Pages) has no content service. The deploy workflow
+// sets VITE_STATIC_SITE=1 and `manage.py export_site` writes public/site.json,
+// which the page falls back to when /api/v1/site/ is not there.
+export const STATIC_SITE = import.meta.env.VITE_STATIC_SITE === '1'
+
 export async function loadSite(previewToken?: string | null): Promise<SiteData> {
   const query = previewToken ? `?preview=${encodeURIComponent(previewToken)}` : ''
+  try {
+    return await fetchSite(query)
+  } catch (error) {
+    // Preview links always need the live API: a snapshot cannot show hidden
+    // sections or bypass the token check.
+    if (STATIC_SITE && !previewToken) {
+      const snapshot = await fetchSnapshot()
+      if (snapshot) return snapshot
+    }
+    throw error
+  }
+}
+
+async function fetchSite(query: string): Promise<SiteData> {
   const response = await fetch(`/api/v1/site/${query}`, { headers: { Accept: 'application/json' } })
   if (!response.ok) {
     let detail = ''
@@ -156,6 +175,20 @@ export async function loadSite(previewToken?: string | null): Promise<SiteData> 
     throw new SiteError(detail || `The site content could not be loaded (${response.status}).`)
   }
   return (await response.json()) as SiteData
+}
+
+async function fetchSnapshot(): Promise<SiteData | null> {
+  try {
+    const response = await fetch(`${import.meta.env.BASE_URL}site.json`, {
+      headers: { Accept: 'application/json' },
+    })
+    if (!response.ok) return null
+    const data = (await response.json()) as SiteData
+    if (!data || !data.site || !Array.isArray(data.sections)) return null
+    return { ...data, preview: false }
+  } catch {
+    return null
+  }
 }
 
 export function items<T>(section: Section): T[] {
